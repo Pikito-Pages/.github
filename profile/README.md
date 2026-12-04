@@ -1,6 +1,6 @@
 <div align="center">
 
-# PiKiTo Pages
+# PiKiTo
 
 ### Seu negócio merece estar na internet do jeito certo.
 
@@ -13,7 +13,7 @@ sem se preocupar com código.
 
 ---
 
-## 🌐 PiKiTo Pages: o seu site, pronto para vender
+## 🌐 Sites: o seu site, pronto para vender
 
 Você conhece o seu negócio como ninguém. A gente cuida da parte digital.
 
@@ -90,7 +90,7 @@ dos nossos produtos.
 
 ---
 
-<sub>🇺🇸 **PiKiTo Pages** builds websites for small businesses: design yours in our builder, see the price
+<sub>🇺🇸 **PiKiTo** builds websites for small businesses: design yours in our builder, see the price
 right away, get a preview and go live. We also offer **OmniCora**, AI-powered customer service that
 understands context before it answers; online booking for **barbershops**; and official websites for
 **musicians**. Start at [pikitopages.com](https://pikitopages.com).</sub>
